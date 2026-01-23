@@ -1,0 +1,17 @@
+<nav style="background-color: #343a40; color: white; padding: 15px 0;" *ngIf="isAuthenticated()">
+  <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+    <h2 style="margin: 0;">{{ title }}</h2>
+    <div style="display: flex; align-items: center; gap: 20px;">
+      <a routerLink="/" routerLinkActive="active" style="color: white; text-decoration: none;">Home</a>
+      <a routerLink="/apply" routerLinkActive="active" style="color: white; text-decoration: none;">Apply for Leave</a>
+      <span *ngIf="currentUser" style="margin-right: 10px;">
+        {{ currentUser.name }} ({{ currentUser.role }})
+      </span>
+      <button (click)="logout()" class="btn btn-secondary" style="padding: 5px 15px; font-size: 14px;">
+        Logout
+      </button>
+    </div>
+  </div>
+</nav>
+
+<router-outlet></router-outlet>

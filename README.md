@@ -4,7 +4,7 @@ Spring Boot service that tracks left applications using a state machine inspired
 
 ## Requirements
 
-- Java 17+
+- Java 8+
 - Maven
 - MySQL (schema `left_apply`)
 

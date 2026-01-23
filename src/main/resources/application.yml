@@ -25,3 +25,7 @@ left:
 logging:
   level:
     root: INFO
+
+jwt:
+  secret: mySecretKeyForJWTTokenGenerationThatShouldBeAtLeast256BitsLongForSecurity
+  expiration: 86400000
